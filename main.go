@@ -12,15 +12,11 @@ type Point struct {
 }
 
 type Tetromino struct {
-    points    []Point
-    letter    rune
-    width     int
-    height    int
-    blockCount int
+	points []Point
+	letter rune
 }
 
 type Board [][]rune
-
 
 // isConnected checks if all blocks in the tetromino are connected orthogonally
 func isConnected(points []Point) bool {
@@ -68,7 +64,6 @@ func containsPoint(points []Point, p Point) bool {
 	}
 	return false
 }
-
 
 func main() {
 	if len(os.Args) != 2 {
@@ -202,7 +197,6 @@ func parseTetromino(lines []string, letter rune) (Tetromino, error) {
 
 	return Tetromino{points: points, letter: letter}, nil
 }
-
 
 func solve(tetrominoes []Tetromino) Board {
 	size := initialBoardSize(len(tetrominoes))
