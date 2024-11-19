@@ -7,17 +7,32 @@ The algorithm is based on a recursive backtracking approach, which tries all pos
 The examples:
 
 ```console
-$ go run main.go examples/easy.txt
+$ go run main.go examples/hardexam
+
+BLLLFFF
+BBLCC.F
+BECCKGG
+EEIIKKG
+EIIJJKG
+AADDJHH
+AADDJHH
+```
+```console
+$ go run main.go -v examples/goodexample00
 
 🔍 Started solving...
-⌛ Time took to solve:  102ms
+
+⌛ Time took to solve:  28.747277509s
+
 📝 Result:
 
-ABBBB
-ACCC.
-A..C.
-ADD..
-DD...
+BLLLFFF
+BBLCC.F
+BECCKGG
+EEIIKKG
+EIIJJKG
+AADDJHH
+AADDJHH
 ```
 
 ## How to run
