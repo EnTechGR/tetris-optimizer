@@ -3,6 +3,7 @@ package main
 
 import (
 	"bufio"
+	"errors"
 	"fmt"
 	"os"
 )
@@ -73,7 +74,12 @@ func main() {
 
 	tetrominoes, err := readTetrominoes(os.Args[1])
 	if err != nil {
-		fmt.Println("ERROR")
+		if errors.Is(err, os.ErrNotExist) {
+			fmt.Println("ERROR", err)
+
+		} else {
+			fmt.Println("ERROR")
+		}
 		return
 	}
 
