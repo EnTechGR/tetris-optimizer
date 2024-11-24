@@ -57,6 +57,16 @@ func ReadTetrominoes(filename string) ([]Tetromino, error) {
 	return tetrominoes, nil
 }
 
+// isValidLine checks if a line of tetromino data is valid
+func isValidLine(line string) bool {
+	for _, c := range line {
+		if c != '.' && c != '#' {
+			return false
+		}
+	}
+	return true
+}
+
 // parseTetromino parses tetrominoes into the internal structure
 func parseTetromino(lines []string, letter rune) (Tetromino, error) {
 	// Check for exact 4 lines

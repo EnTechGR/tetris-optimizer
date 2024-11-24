@@ -30,7 +30,8 @@ func main() {
 		if errors.Is(err, os.ErrNotExist) {
 			fmt.Println("ERROR: File does not exist", err)
 		} else {
-			fmt.Println("ERROR: Failed to read tetrominoes", err)
+			// fmt.Println("ERROR: Failed to read tetrominoes", err)
+			fmt.Println("ERROR")
 		}
 		return
 	}
